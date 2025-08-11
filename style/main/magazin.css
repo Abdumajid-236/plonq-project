@@ -1,0 +1,156 @@
+.main {
+    margin-bottom: 200px;
+}
+
+.magazin-info__bottom {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.magazin-info__top {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.magazin-top__image {
+    height: 455px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+
+.magazin-image__title {
+    width: 100%;
+    max-width: 185px;
+    margin-top: 40px;
+}
+
+.magazin-title__link {
+    border: solid;
+    border-radius: 20px;
+    color: black;
+    padding: 10px 25px 10px 25px;
+    margin-right: 35px;
+    margin-top: 30px;
+}
+
+
+
+.magazin-electron__title {
+    width: 100%;
+    max-width: 197px;
+    font-size: 25px;
+}
+
+.magazin-title__text {
+    width: 100%;
+    max-width: 290px;
+    margin-top: 25px;
+    margin-bottom: 30px;
+}
+
+.magazin-text__link {
+    color: black;
+    margin-right: 15px;
+}
+
+
+.magazin-bottom__left {
+    display: flex;
+}
+
+.magazin-left__electron {
+    margin-top: 150px;
+}
+
+.magazin-left__image{
+    width: 78px;
+    
+}
+
+/* magazin right-start */
+
+.magazin-bottom__right {
+    display: flex;
+}
+
+.magazin-right__program {
+    margin-top: 150px;
+}
+
+.magazin-program__title {
+    font-size: 20px;
+}
+
+
+.magazin-title__text {
+    width: 100%;
+    max-width: 296px;
+}
+
+.magazin-text__btn {
+    color: black;
+    margin-right: 15px;
+}
+
+@media (max-width:1420px) {
+    .magazin-top__image {
+        height: 300px;
+    }
+}
+
+@media (max-width:1000px) {
+    .magazin-top__image {
+        height: 200px;
+    }
+}
+
+@media (max-width:750px) {
+    .magazin-top__image {
+        height: 150px;
+    }
+}
+
+@media (max-width:540px) {
+    .magazin-top__image {
+        height: 100px;
+    }
+}
+
+@media (max-width:1000px) {
+    .magazin-info__bottom {
+        flex-direction: column;
+        gap: 50px;
+        align-items: center;
+    }
+}
+
+@media (max-width:540px) {
+    .magazin-info__top {
+        flex-direction: column;
+    }
+
+    .magazin-bottom__left {
+        flex-direction: column;
+        align-items: center;
+    }
+    .magazin-left__image{
+    }
+    .magazin-bottom__right{
+        flex-direction: column;
+    }
+}
+
+@media (max-width:540px) {
+    .magazin-left__electron{
+        margin-top: 100px;
+    }
+     .magazin-right__program{
+        margin-top: 100px;
+    }
+    .magazin-bottom__photo{
+        margin-top: 40px;
+    }
+}

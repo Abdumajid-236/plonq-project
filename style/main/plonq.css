@@ -1,0 +1,58 @@
+/* plonq start */
+.plonq {
+    padding-top: 201px;
+}
+
+.plonq-box {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    align-items: center;
+}
+
+.plonq-left__text {
+    max-width: 210px;
+    width: 100%;
+    font-family: "RCM";
+    font-size: 20px;
+    line-height: 133%;
+    letter-spacing: -0.02em;
+    color: black;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.plonq-left__link {
+    font-family: "RCM";
+    font-size: 15px;
+    line-height: 133%;
+    letter-spacing: -0.02em;
+    color: black;
+}
+
+.plonq-left__icon {
+    color: black;
+    margin-left: 20px;
+    margin-right: 80px;
+}
+
+.plonq-left__btn {
+    font-family: "RCM";
+    font-size: 15px;
+    line-height: 133%;
+    letter-spacing: -0.02em;
+    color: beige;
+}
+
+.plonq-right__image {
+    max-width: 480px;
+    width: 100%;
+}
+
+@media (max-width: 935px) {
+    .plonq-box {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+}

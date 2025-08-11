@@ -1,0 +1,132 @@
+
+.electron-graphic {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 186px;
+}
+
+.electron-left__box {
+    display: flex;
+    align-items: center;
+}
+
+.electron-left__ease {
+    display: flex;
+}
+
+.electron-info__text {
+    font-family: "RCM";
+    font-size: 15px;
+    line-height: 133%;
+    letter-spacing: -0.02em;
+    max-width: 208px;
+    width: 100%;
+    color: rgb(83, 83, 83);
+    padding-top: 40px;
+    padding-bottom: 25px;
+}
+
+.electron-info__link {
+    font-family: "RCM";
+    font-size: 15px;
+    line-height: 133%;
+    letter-spacing: -0.02em;
+    color: black;
+    border: solid;
+    border-radius: 20px;
+    padding: 12px 67px;
+}
+
+.electron-info__btn {
+    font-family: "RCM";
+    font-size: 15px;
+    line-height: 133%;
+    letter-spacing: -0.02em;
+    color: black;
+    display: flex;
+    flex-direction: column;
+    margin-top: 40px;
+    height: 60px;
+    font-weight: 700;
+}
+
+.electron-right__group {
+    display: flex;
+    align-items: center;
+}
+
+.electron-complex__text {
+    max-width: 210px;
+    width: 100%;
+    font-family: "RCM";
+    font-size: 20px;
+    line-height: 24px;
+    color: rgb(83, 83, 83);
+    margin-top: 40px;
+    margin-bottom: 30px;
+}
+
+
+.electron-group__btn {
+    font-family: "RCM";
+    font-size: 15px;
+    line-height: 133%;
+    letter-spacing: -0.02em;
+    color: black;
+    display: flex;
+    margin-bottom: 25px;
+}
+
+
+.electron-group__link {
+    font-family: "RCM";
+    font-size: 15px;
+    line-height: 133%;
+    letter-spacing: -0.02em;
+    color: black;
+    border: solid;
+    border-radius: 20px;
+    padding: 12px 67px;
+}
+
+@media (max-width:1250px) {
+    .electron-graphic {
+        align-items: center;
+        flex-direction: column;
+        gap: 0;
+    }
+}
+
+@media (max-width:590px) {
+    .electron-left__box {
+        margin-left: 35px;
+    }
+}
+
+@media (max-width:600px) {
+    .electron-left__box {
+        flex-direction: column;
+    }
+}
+
+@media (max-width:600px) {
+    .electron-right__group {
+        flex-direction: column;
+    }
+}
+
+@media (max-width:600px) {
+    .electron-graphic {
+        gap: 30px;
+    }
+}
+
+@media (max-width:600px) {
+    .electron-graphic__right {
+        gap: 30px;
+    }
+    .electron{
+        padding-bottom: 50px;
+    }
+}

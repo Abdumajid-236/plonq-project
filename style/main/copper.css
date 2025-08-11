@@ -1,0 +1,75 @@
+
+.copper-box{
+    display: flex;
+    justify-content: center;
+    gap: 220px;
+}
+
+.copper-left__ease{
+    display: flex;
+    align-items: center;
+}
+
+.copper-logo__text {
+    color: rgb(114, 114, 114);
+    font-family: "RCM";
+    font-size: 25px;
+    line-height: 24px;
+    width: 100%;
+    max-width: 132px;
+    padding-top: 30px;
+    padding-bottom: 40px;
+}
+
+.copper-text__link {
+    width: 100%;
+    color: beige;
+    font-size: 20px;
+}
+
+
+.copper-right__pro{
+    display: flex;
+    align-items: center;
+}
+
+.copper-logo__text {
+    color: rgb(114, 114, 114);
+    font-family: "RCM";
+    font-size: 20px;
+    line-height: 20px;
+    width: 100%;
+    max-width: 195px;
+    padding-top: 30px;
+    padding-bottom: 40px;
+}
+
+.copper-text__link {
+    width: 100%;
+    color: beige;
+    font-size: 20px;
+}
+
+
+@media (max-width:1250px) {
+     .copper-box{
+        align-items: center;
+        flex-direction: column;
+        gap: 0;
+    }
+}
+
+@media (max-width:600px) {
+    .copper-box__left{
+        gap: 30px;
+    }
+    .copper-left__ease{
+        flex-direction: column;
+    }
+    .copper-box__right{
+        gap: 30px;
+    }
+    .copper-right__pro{
+        flex-direction: column;
+    }
+}

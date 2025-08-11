@@ -1,0 +1,12 @@
+@font-face {
+    font-family:"RCM";
+    src: url(../fonts/Roboto_Condensed-Medium.ttf);
+}
+@font-face {
+    font-family:"RCR";
+    src: url(../fonts/Roboto_Condensed-Regular.ttf);
+}
+@font-face {
+    font-family:"RSCL";
+    src: url(../fonts/Roboto_SemiCondensed-Light.ttf);
+}
